@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Notificacao Aleatoria
+Exec=/bin/bash -c 'sleep 5 && FRASE=$(shuf -n 1 "$HOME/Documentos/scripts/frase-do-dia/frases.txt") && /usr/bin/notify-send -u critical -t 0 "Frase do Dia" "$FRASE"'
+StartupNotify=false
+Terminal=false
